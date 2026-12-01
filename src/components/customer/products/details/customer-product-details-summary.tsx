@@ -58,7 +58,6 @@ export function CustomerProductDetailsSummary({
   const baseSalePrice = extractSalePrice(product);
   const tradeInDiscount = hasTradeIn ? Math.min(15000, Math.round(baseSalePrice * 0.15)) : 0;
   const finalPrice = Math.max(1, baseSalePrice - tradeInDiscount);
-  const monthlyEmi = Math.round(finalPrice / 24);
 
   function handleCheckPincode(e: React.FormEvent) {
     e.preventDefault();
@@ -123,13 +122,9 @@ export function CustomerProductDetailsSummary({
           {product.salePercentage > 0 || hasTradeIn ? (
             <p className="font-bold text-emerald-600 flex items-center gap-1">
               <Zap className="h-3.5 w-3.5" />
-              You save ₹{(product.price - finalPrice).toLocaleString("en-IN")} on this order!
+              You save ₹XXXX on this order!
             </p>
           ) : null}
-
-          <span className="font-bold text-primary bg-primary/10 px-2.5 py-1 rounded-lg">
-            ⚡ 0% No-Cost EMI from ₹{monthlyEmi.toLocaleString("en-IN")}/month
-          </span>
         </div>
       </div>
 
@@ -178,7 +173,7 @@ export function CustomerProductDetailsSummary({
               Instant Smartphone Exchange Bonus
             </p>
             <p className="text-[11px] text-muted-foreground">
-              Trade in your old Apple, Samsung, or OnePlus smartphone for instant discount.
+              Trade in your old SiOL smartphone for instant discount.
             </p>
           </div>
           <button
@@ -190,7 +185,7 @@ export function CustomerProductDetailsSummary({
                 : "bg-white text-primary border-primary/30 hover:bg-primary/10"
             }`}
           >
-            {hasTradeIn ? "✓ Applied -₹" + tradeInDiscount.toLocaleString("en-IN") : "+ Add Trade-In"}
+            {hasTradeIn ? "✓ Applied -₹XXXX" : "+ Add Trade-In"}
           </button>
         </div>
       </div>

@@ -185,7 +185,7 @@ export function AdminSettings() {
                   </Label>
                   <Input
                     id="bannerTitle"
-                    placeholder="e.g. Galaxy S25 Ultra or Summer Mega Sale"
+                    placeholder="e.g. SiOL S25 Ultra or Summer Mega Sale"
                     value={title}
                     onChange={(e) => setTitle(e.target.value)}
                   />
@@ -209,7 +209,7 @@ export function AdminSettings() {
                   </Label>
                   <Input
                     id="bannerLink"
-                    placeholder="e.g. /collections?brand=Samsung"
+                    placeholder="e.g. /collections?brand=SiOL"
                     value={link}
                     onChange={(e) => setLink(e.target.value)}
                   />

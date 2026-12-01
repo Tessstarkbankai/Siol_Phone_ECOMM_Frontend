@@ -188,6 +188,7 @@ export function CustomerMobileNavbar({
           ? `/collections?category=${tabletCat._id}`
           : "/collections?category=tablets-laptops",
         icon: Laptop,
+        badge: "Coming Soon",
       },
       {
         label: "Audio & Wearables",
@@ -195,6 +196,7 @@ export function CustomerMobileNavbar({
           ? `/collections?category=${audioCat._id}`
           : "/collections?category=audio",
         icon: Headphones,
+        badge: "Coming Soon",
       },
     ];
 

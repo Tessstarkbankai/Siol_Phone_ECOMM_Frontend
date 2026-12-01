@@ -173,7 +173,7 @@ export function VendorProductDialog({
                 id="title"
                 value={formValues.title}
                 onChange={(e) => updateField("title", e.target.value)}
-                placeholder="e.g. iPhone 16 Pro Max 256GB"
+                placeholder="e.g. SiOL 16 Pro Max 256GB"
                 className="h-10 text-xs rounded-xl"
               />
             </div>

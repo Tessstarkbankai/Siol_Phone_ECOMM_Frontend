@@ -14,9 +14,13 @@ import { toast } from "sonner";
 
 type CustomerProductCardProps = {
   product: CustomerProduct;
+  showColorSwatches?: boolean;
 };
 
-export function CustomerProductCard({ product }: CustomerProductCardProps) {
+export function CustomerProductCard({
+  product,
+  showColorSwatches = true,
+}: CustomerProductCardProps) {
   const navigate = useNavigate();
   const { isSignedIn } = useAuth();
   const [selectedColorIdx, setSelectedColorIdx] = useState(0);
@@ -35,8 +39,6 @@ export function CustomerProductCard({ product }: CustomerProductCardProps) {
       ? product.price
       : Math.round(salePrice * (1 + (product.salePercentage > 0 ? product.salePercentage / 100 : 0.25)));
   const savings = originalPrice - salePrice;
-  const exchangeDiscount = salePrice >= 120000 ? 8000 : 7000;
-  const emiMonths = salePrice >= 120000 ? 24 : 18;
 
   // Swatch colors (use product colors or curated aesthetic neutrals)
   const colors =
@@ -130,35 +132,39 @@ export function CustomerProductCard({ product }: CustomerProductCardProps) {
         </div>
 
         {/* Color Swatches (Centered directly below image) */}
-        <div className="flex items-center justify-center gap-2.5 my-3 h-5">
-          {colors.slice(0, 4).map((color, idx) => {
-            const isSelected = selectedColorIdx === idx;
-            const bg = getSwatchColor(color);
+        {showColorSwatches ? (
+          <div className="flex items-center justify-center gap-2.5 my-3 h-5">
+            {colors.slice(0, 4).map((color, idx) => {
+              const isSelected = selectedColorIdx === idx;
+              const bg = getSwatchColor(color);
 
-            return (
-              <button
-                key={color + idx}
-                type="button"
-                onClick={(e) => {
-                  e.preventDefault();
-                  e.stopPropagation();
-                  setSelectedColorIdx(idx);
-                }}
-                className={`rounded-full transition-all flex items-center justify-center ${
-                  isSelected
-                    ? "h-4 w-4 border border-neutral-700 p-0.5"
-                    : "h-2.5 w-2.5 hover:scale-125"
-                }`}
-                title={color}
-              >
-                <span
-                  className="h-full w-full rounded-full border border-black/10 shadow-2xs"
-                  style={{ backgroundColor: bg }}
-                />
-              </button>
-            );
-          })}
-        </div>
+              return (
+                <button
+                  key={color + idx}
+                  type="button"
+                  onClick={(e) => {
+                    e.preventDefault();
+                    e.stopPropagation();
+                    setSelectedColorIdx(idx);
+                  }}
+                  className={`rounded-full transition-all flex items-center justify-center ${
+                    isSelected
+                      ? "h-4 w-4 border border-neutral-700 p-0.5"
+                      : "h-2.5 w-2.5 hover:scale-125"
+                  }`}
+                  title={color}
+                >
+                  <span
+                    className="h-full w-full rounded-full border border-black/10 shadow-2xs"
+                    style={{ backgroundColor: bg }}
+                  />
+                </button>
+              );
+            })}
+          </div>
+        ) : (
+          <div className="mt-3" />
+        )}
 
         {/* Eyebrow / Promotion Tag */}
         <p className="text-xs sm:text-[13px] font-normal text-neutral-500 mb-1">
@@ -181,17 +187,17 @@ export function CustomerProductCard({ product }: CustomerProductCardProps) {
         <div>
           <div className="flex items-baseline gap-2 flex-wrap">
             <span className="text-base sm:text-lg md:text-xl font-bold text-neutral-900">
-              From ₹{salePrice.toLocaleString("en-IN")}
+              From ₹XXXX
             </span>
             {originalPrice > salePrice ? (
               <span className="text-xs sm:text-sm text-neutral-400 line-through font-normal">
-                ₹{originalPrice.toLocaleString("en-IN")}
+                ₹XXXX
               </span>
             ) : null}
           </div>
           {savings > 0 ? (
             <p className="text-xs sm:text-sm font-semibold text-[#e11d48] mt-0.5">
-              Save Up To ₹{savings.toLocaleString("en-IN")}
+              Save Up To ₹XXXX
             </p>
           ) : null}
         </div>
@@ -203,11 +209,7 @@ export function CustomerProductCard({ product }: CustomerProductCardProps) {
         <ul className="space-y-1 text-xs sm:text-[13px] text-neutral-600 font-normal">
           <li className="flex items-center gap-2 truncate">
             <span className="h-1 w-1 rounded-full bg-neutral-600 shrink-0" />
-            <span>₹{exchangeDiscount.toLocaleString("en-IN")} Off on Exchange</span>
-          </li>
-          <li className="flex items-center gap-2 truncate">
-            <span className="h-1 w-1 rounded-full bg-neutral-600 shrink-0" />
-            <span>Up to {emiMonths} Months No Cost EMI</span>
+            <span>₹XXXX Off on Exchange</span>
           </li>
         </ul>
 

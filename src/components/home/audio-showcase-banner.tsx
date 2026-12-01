@@ -18,34 +18,18 @@ export function AudioShowcaseBanner() {
             {/* Subtle Vignette for Contrast */}
             <div className="absolute inset-0 bg-gradient-to-t from-slate-950/40 via-transparent to-transparent pointer-events-none" />
 
-            {/* Floating Pricing & Buy Now Pill */}
+            {/* Floating Coming Soon Pill */}
             <div className="absolute bottom-1.5 right-1.5 sm:bottom-6 sm:right-6 lg:bottom-8 lg:right-10 xl:right-16 z-10">
-              <div className="flex items-center gap-1.5 sm:gap-4 rounded-lg sm:rounded-2xl bg-slate-950/90 backdrop-blur-md border border-white/20 px-2 py-1 sm:px-4 sm:py-2.5 shadow-2xl">
+              <div className="flex items-center gap-2 sm:gap-3 rounded-lg sm:rounded-2xl bg-slate-950/90 backdrop-blur-md border border-white/20 px-3 py-1.5 sm:px-5 sm:py-3 shadow-2xl">
+                <span className="h-2 w-2 rounded-full bg-amber-400 animate-pulse shrink-0" />
                 <div>
                   <div className="text-[7.5px] sm:text-[10px] uppercase font-bold tracking-wider text-slate-400 leading-tight">
-                    Introductory Offer
+                    SiOL TWS &amp; Audio
                   </div>
-                  <div className="flex items-baseline gap-1 sm:gap-1.5 mt-0.5">
-                    <span className="text-[11px] sm:text-lg font-bold text-white leading-none">
-                      ₹3,999
-                    </span>
-                    <span className="text-[9px] sm:text-xs text-slate-400 line-through leading-none">
-                      ₹5,999
-                    </span>
-                    <span className="text-[7.5px] sm:text-[10px] font-bold text-emerald-400 bg-emerald-500/20 px-1 py-0.5 sm:px-1.5 sm:py-0.5 rounded leading-none">
-                      33% OFF
-                    </span>
+                  <div className="text-[11px] sm:text-base font-bold text-white leading-tight mt-0.5">
+                    Coming Soon
                   </div>
                 </div>
-                <Button
-                  asChild
-                  size="sm"
-                  className="rounded-md sm:rounded-xl bg-white hover:bg-slate-100 text-slate-900 font-bold text-[10px] sm:text-xs h-6 sm:h-9 px-2 sm:px-4 shadow-sm cursor-pointer shrink-0"
-                >
-                  <Link to="/collections?search=headphone">
-                    Buy Now
-                  </Link>
-                </Button>
               </div>
             </div>
           </div>

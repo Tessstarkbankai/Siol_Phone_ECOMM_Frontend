@@ -51,9 +51,9 @@ const DEFAULT_FEATURE_PHONES: CustomerHomeProduct[] = [
     createdAt: new Date().toISOString(),
   },
   {
-    _id: "fp_nokia_3210",
-    title: "Nokia 3210 4G Heritage Retro Edition",
-    brand: "Nokia",
+    _id: "fp_siol_3210",
+    title: "SiOL 3210 4G Heritage Retro Edition",
+    brand: "SiOL",
     image: "/Frame 1984079653.png",
     price: 4499,
     finalPrice: 3999,
@@ -61,9 +61,9 @@ const DEFAULT_FEATURE_PHONES: CustomerHomeProduct[] = [
     createdAt: new Date().toISOString(),
   },
   {
-    _id: "fp_jiophone_prima",
-    title: "JioPhone Prima 4G Smart Feature Phone",
-    brand: "JioPhone",
+    _id: "fp_siol_prima",
+    title: "SiOL Prima 4G Smart Feature Phone",
+    brand: "SiOL",
     image: "/Frame 1984079647.png",
     price: 2999,
     finalPrice: 2599,
@@ -316,15 +316,13 @@ export function HeroProductsBanner({
                   ? item.price
                   : Math.round(item.finalPrice * 1.25);
               const savings = originalPrice - item.finalPrice;
-              const exchangeDiscount = item.finalPrice >= 120000 ? 8000 : 7000;
-              const emiMonths = item.finalPrice >= 120000 ? 24 : 18;
 
               return (
                 <div
                   key={item._id}
                   className="group relative w-[240px] sm:w-[280px] md:w-[310px] shrink-0 rounded-2xl sm:rounded-3xl border border-neutral-100 bg-white p-4 sm:p-5 shadow-xs transition-all duration-300 hover:shadow-xl hover:border-neutral-200 flex flex-col justify-between overflow-hidden"
                 >
-                  {/* Top: Image, Swatches, Eyebrow & Title */}
+                  {/* Top: Image, Eyebrow & Title */}
                   <div>
                     {/* Pure Image - NO BOX CONTAINER */}
                     <Link
@@ -339,17 +337,8 @@ export function HeroProductsBanner({
                       />
                     </Link>
 
-                    {/* Color Swatches (Centered) */}
-                    <div className="flex items-center justify-center gap-2 my-3 h-5">
-                      <span className="h-4 w-4 rounded-full border border-neutral-700 p-0.5 flex items-center justify-center">
-                        <span className="h-full w-full rounded-full bg-[#f5d0b5]" />
-                      </span>
-                      <span className="h-2.5 w-2.5 rounded-full bg-[#374151]" />
-                      <span className="h-2.5 w-2.5 rounded-full bg-[#e5e7eb]" />
-                    </div>
-
                     {/* Eyebrow */}
-                    <p className="text-xs font-normal text-neutral-500 mb-1">
+                    <p className="text-xs font-normal text-neutral-500 mt-3 mb-1">
                       With Gift
                     </p>
 
@@ -368,17 +357,17 @@ export function HeroProductsBanner({
                     <div>
                       <div className="flex items-baseline gap-2 flex-wrap">
                         <span className="text-base sm:text-lg font-bold text-neutral-900">
-                          From {formatPrice(item.finalPrice)}
+                          From ₹XXXX
                         </span>
                         {originalPrice > item.finalPrice ? (
                           <span className="text-xs text-neutral-400 line-through font-normal">
-                            {formatPrice(originalPrice)}
+                            ₹XXXX
                           </span>
                         ) : null}
                       </div>
                       {savings > 0 ? (
                         <p className="text-xs font-semibold text-[#e11d48] mt-0.5">
-                          Save Up To {formatPrice(savings)}
+                          Save Up To ₹XXXX
                         </p>
                       ) : null}
                     </div>
@@ -390,11 +379,7 @@ export function HeroProductsBanner({
                     <ul className="space-y-1 text-xs text-neutral-600 font-normal">
                       <li className="flex items-center gap-2 truncate">
                         <span className="h-1 w-1 rounded-full bg-neutral-600 shrink-0" />
-                        <span>₹{exchangeDiscount.toLocaleString("en-IN")} Off on Exchange</span>
-                      </li>
-                      <li className="flex items-center gap-2 truncate">
-                        <span className="h-1 w-1 rounded-full bg-neutral-600 shrink-0" />
-                        <span>Up to {emiMonths} Months No Cost EMI</span>
+                        <span>₹XXXX Off on Exchange</span>
                       </li>
                     </ul>
 

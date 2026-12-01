@@ -35,7 +35,55 @@ export function Collections() {
     ? `${activeCategory.name} Collection`
     : filters.brand
     ? `${filters.brand} Collection`
-    : "All Smartphones & Electronics";
+    : "All Smartphones & Feature Phones";
+
+  const params = new URLSearchParams(window.location.search);
+  const searchTerm = (params.get("search") || "").toLowerCase();
+  const rawCatParam = (params.get("category") || "").toLowerCase();
+  const activeCatName = (activeCategory?.name || "").toLowerCase();
+
+  const isComingSoonCategory =
+    activeCatName.includes("tablet") ||
+    activeCatName.includes("laptop") ||
+    activeCatName.includes("audio") ||
+    activeCatName.includes("tws") ||
+    activeCatName.includes("bud") ||
+    activeCatName.includes("headphone") ||
+    rawCatParam.includes("tablet") ||
+    rawCatParam.includes("audio") ||
+    rawCatParam.includes("tws") ||
+    searchTerm.includes("tablet") ||
+    searchTerm.includes("tws") ||
+    searchTerm.includes("audio") ||
+    searchTerm.includes("headphone") ||
+    searchTerm.includes("earbud") ||
+    searchTerm.includes("bud");
+
+  const visibleProducts = isComingSoonCategory
+    ? []
+    : products.filter((p) => {
+        const cat = (p.category?.name || "").toLowerCase();
+        const title = (p.title || "").toLowerCase();
+        const isTabletOrTws =
+          cat.includes("tablet") ||
+          cat.includes("laptop") ||
+          cat.includes("audio") ||
+          cat.includes("tws") ||
+          cat.includes("bud") ||
+          cat.includes("headphone") ||
+          cat.includes("watch") ||
+          cat.includes("charger") ||
+          cat.includes("magsafe") ||
+          title.includes("tablet") ||
+          title.includes("ipad") ||
+          title.includes("tws") ||
+          title.includes("earbud") ||
+          title.includes("headphone") ||
+          title.includes("buds") ||
+          title.includes("watch") ||
+          title.includes("charger");
+        return !isTabletOrTws;
+      });
 
   return (
     <div className="min-h-screen bg-background pb-16">
@@ -69,7 +117,9 @@ export function Collections() {
                 {collectionTitle}
               </h1>
               <p className="text-sm text-muted-foreground">
-                Showing {products.length} {products.length === 1 ? "product" : "products"}
+                {isComingSoonCategory
+                  ? "Coming Soon"
+                  : `Showing ${visibleProducts.length} ${visibleProducts.length === 1 ? "product" : "products"}`}
               </p>
             </div>
 
@@ -172,8 +222,28 @@ export function Collections() {
               </div>
             ) : null}
 
+            {/* Coming Soon State for Tablet & TWS */}
+            {!loading && isComingSoonCategory ? (
+              <Card className="rounded-2xl border-border bg-card shadow-sm p-12 text-center">
+                <CardContent className="space-y-4 flex flex-col items-center">
+                  <span className="inline-flex items-center gap-1.5 rounded-full bg-amber-500/10 border border-amber-200 px-3.5 py-1 text-xs font-bold uppercase tracking-widest text-amber-700">
+                    Coming Soon
+                  </span>
+                  <h3 className="text-2xl font-black text-foreground">
+                    SiOL Tablets &amp; TWS Audio — Coming Soon
+                  </h3>
+                  <p className="text-sm text-muted-foreground max-w-md">
+                    We are currently showcasing SiOL Smartphones and Feature Phones. Tablets and TWS audio products are launching soon!
+                  </p>
+                  <Button onClick={clearFilters} className="bg-primary text-white font-bold h-10 px-6 rounded-lg">
+                    Explore Smartphones &amp; Feature Phones
+                  </Button>
+                </CardContent>
+              </Card>
+            ) : null}
+
             {/* Empty State */}
-            {!loading && !products.length ? (
+            {!loading && !isComingSoonCategory && !visibleProducts.length ? (
               <Card className="rounded-2xl border-border bg-card shadow-sm p-12 text-center">
                 <CardContent className="space-y-4 flex flex-col items-center">
                   <div className="flex h-16 w-16 items-center justify-center rounded-2xl bg-primary/10 text-primary">
@@ -193,9 +263,9 @@ export function Collections() {
             ) : null}
 
             {/* Product Cards */}
-            {!loading && products.length > 0 ? (
+            {!loading && !isComingSoonCategory && visibleProducts.length > 0 ? (
               <div className="grid grid-cols-2 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 sm:gap-6">
-                {products.map((product) => (
+                {visibleProducts.map((product) => (
                   <CustomerProductCard key={product._id} product={product} />
                 ))}
               </div>

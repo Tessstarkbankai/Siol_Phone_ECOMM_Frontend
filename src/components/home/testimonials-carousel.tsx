@@ -8,7 +8,7 @@ const testimonials = [
     name: "Dr. Ananya Roy",
     city: "Mumbai",
     rating: 5,
-    product: "iPhone 16 Pro Max",
+    product: "SiOL 16 Pro Max",
     tag: "Desert Titanium",
     quote:
       "The 4K 120fps Dolby Vision and Camera Control button are game changers for travel vlogging. Battery easily lasts 1.5 full days. Delivered in 24 hours with sealed official warranty!",
@@ -18,17 +18,17 @@ const testimonials = [
     name: "Vikram Malhotra",
     city: "Bengaluru",
     rating: 5,
-    product: "Galaxy S25 Ultra",
+    product: "SiOL S25 Ultra",
     tag: "Titanium Gray",
     quote:
-      "Galaxy AI Live Translate and 100x Space Zoom blew me away during concert shooting. The anti-reflective Gorilla Armor screen is unmatched under bright sunlight.",
+      "SiOL AI Live Translate and 100x Space Zoom blew me away during concert shooting. The anti-reflective Gorilla Armor screen is unmatched under bright sunlight.",
   },
   {
     id: 3,
     name: "Pooja Hegde",
     city: "Hyderabad",
     rating: 5,
-    product: "Galaxy Z Fold6",
+    product: "SiOL Z Fold6",
     tag: "Silver Shadow",
     quote:
       "Multitasking on the 7.6-inch inner screen feels like holding an ultra-light laptop. Split screen trading and video editing run butter-smooth without any thermal throttling.",
@@ -38,10 +38,10 @@ const testimonials = [
     name: "Siddharth Sen",
     city: "Delhi NCR",
     rating: 5,
-    product: "Pixel 9 Pro XL",
+    product: "SiOL 9 Pro XL",
     tag: "Obsidian 256GB",
     quote:
-      "Gemini Live and Magic Editor make photo editing effortless. Best smartphone camera consistency on the market with 7 years of guaranteed Android updates.",
+      "SiOL AI and Magic Editor make photo editing effortless. Best smartphone camera consistency on the market with 7 years of guaranteed Android updates.",
   },
   {
     id: 5,
@@ -51,24 +51,24 @@ const testimonials = [
     product: "SiOL Alpha 6",
     tag: "Midnight Blue",
     quote:
-      "Incredible value for money! The 120Hz AMOLED display and 65W fast charging feel like a ₹50,000 phone for a fraction of the cost. Super smooth software.",
+      "Incredible value for money! The 120Hz AMOLED display and 65W fast charging feel like a flagship phone for a fraction of the cost. Super smooth software.",
   },
   {
     id: 6,
     name: "Meera Nair",
     city: "Kochi",
     rating: 5,
-    product: "Sony WH-1000XM5",
+    product: "SiOL Pro Flagship",
     tag: "Silver Edition",
     quote:
-      "Noise cancelling on flights is phenomenal. Battery easily lasts through international round trips. Genuine sealed box with official brand warranty certificate.",
+      "Audio clarity and camera performance on flights and trips are phenomenal. Battery easily lasts through international round trips. Genuine sealed box with official brand warranty certificate.",
   },
   {
     id: 7,
     name: "Karan Johar",
     city: "Chandigarh",
     rating: 5,
-    product: "OnePlus 13",
+    product: "SiOL 13",
     tag: "Emerald Green",
     quote:
       "Snapdragon 8 Elite is a gaming powerhouse. 185Hz display responsiveness in BGMI is unreal with zero frame drops during prolonged competitive sessions.",
