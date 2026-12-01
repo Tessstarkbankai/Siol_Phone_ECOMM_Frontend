@@ -304,13 +304,6 @@ export function CustomerNavbar() {
             </button>
 
             <Link
-              to="/collections"
-              className="px-3 py-2 text-xs font-semibold rounded-xl text-neutral-700 hover:bg-neutral-100 hover:text-neutral-900 transition"
-            >
-              All Phones
-            </Link>
-
-            <Link
               to="/privacy-policy"
               className="px-3 py-2 text-xs font-semibold rounded-xl text-neutral-700 hover:bg-neutral-100 hover:text-neutral-900 transition"
             >
@@ -512,7 +505,7 @@ export function CustomerNavbar() {
           <div className="mx-auto max-w-7xl px-4 py-5 sm:px-6 lg:px-8 space-y-4">
             {/* Top Navigation Strip: Samsung-style Minimal Category Tabs + View All CTA */}
             <div className="flex items-center justify-between border-b border-neutral-200/90 pb-3 gap-4">
-              <div className="flex items-center gap-1 sm:gap-2 overflow-x-auto scrollbar-none py-0.5">
+              <div className="flex items-center gap-1 sm:gap-2 py-0.5">
                 {megaTabs.map((tab) => {
                   const isActive = activeMegaCategory === tab.id;
                   return (
