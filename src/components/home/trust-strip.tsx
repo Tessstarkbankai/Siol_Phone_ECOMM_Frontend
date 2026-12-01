@@ -4,7 +4,7 @@ export function TrustStrip() {
   const stats = [
     {
       icon: Award,
-      value: "Official Brand Sealed",
+      value: "Best Price Guarantee",
       title: "100% Genuine & IMEI Verified",
       desc: "Direct Apple & Samsung brand warranty",
       gradient: "from-blue-500/10 to-indigo-500/10",
