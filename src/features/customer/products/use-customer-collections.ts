@@ -135,6 +135,20 @@ export function useCustomerProductList() {
     [searchParams, updateParams],
   );
 
+  // set or clear the category (empty value = all categories)
+
+  const setCategory = (value: string) => {
+    const nextValue = new URLSearchParams(searchParams);
+
+    if (value) {
+      nextValue.set("category", value);
+    } else {
+      nextValue.delete("category");
+    }
+
+    updateParams(nextValue);
+  };
+
   //clear all filters
 
   const clearFilters = () => {
@@ -238,6 +252,7 @@ export function useCustomerProductList() {
     changeSort,
     availableColors,
     toggleFacet,
+    setCategory,
     clearFilters,
     activeFilterBadges,
   };

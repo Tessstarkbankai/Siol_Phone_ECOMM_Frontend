@@ -1,6 +1,5 @@
 import { Link } from "react-router-dom";
 import { SlidersHorizontal, Sparkles, X } from "lucide-react";
-import CustomerFiltersPanel from "@/components/customer/products/customer-filters-panel";
 import CustomerProductCard from "@/components/customer/products/customer-product-card";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
@@ -13,13 +12,6 @@ import {
   SelectTrigger,
   SelectValue,
 } from "@/components/ui/select";
-import {
-  Sheet,
-  SheetContent,
-  SheetHeader,
-  SheetTitle,
-  SheetTrigger,
-} from "@/components/ui/sheet";
 import type { ProductSort } from "@/features/customer/products/types";
 import { useCustomerProductList } from "@/features/customer/products/use-customer-collections";
 
@@ -31,9 +23,9 @@ export function Collections() {
     products,
     hasActiveFilters,
     categories,
-    availableColors,
     filters,
     toggleFacet,
+    setCategory,
     clearFilters,
     activeFilterBadges,
   } = useCustomerProductList();
@@ -81,8 +73,29 @@ export function Collections() {
               </p>
             </div>
 
-            {/* Sort Controls */}
-            <div className="flex items-center gap-3">
+            {/* Category & Sort Controls */}
+            <div className="flex flex-wrap items-center gap-3">
+              <span className="text-xs font-bold uppercase tracking-wider text-muted-foreground">
+                Category:
+              </span>
+              <Select
+                value={activeCategory ? activeCategory._id : "all"}
+                onValueChange={(value) => setCategory(value === "all" ? "" : value)}
+              >
+                <SelectTrigger className="w-[180px] bg-card border-border rounded-lg h-10 font-semibold text-xs">
+                  <SelectValue placeholder="All Categories" />
+                </SelectTrigger>
+                <SelectContent className="rounded-xl">
+                  <SelectItem value="all">All Categories</SelectItem>
+                  {categories.map((category) => (
+                    <SelectItem key={category._id} value={category._id}>
+                      {category.name}
+                    </SelectItem>
+                  ))}
+                </SelectContent>
+              </Select>
+
+
               <span className="text-xs font-bold uppercase tracking-wider text-muted-foreground">
                 Sort By:
               </span>
@@ -106,8 +119,8 @@ export function Collections() {
 
       {/* Main Listing Layout */}
       <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
-        {/* Active Filter Badges & Mobile Trigger */}
-        <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
+        {/* Active Filter Badges */}
+        <div className="mb-6 flex flex-wrap items-center gap-3">
           <div className="flex flex-wrap items-center gap-2">
             {activeFilterBadges.map((item) => (
               <Badge
@@ -139,54 +152,14 @@ export function Collections() {
               </Button>
             ) : null}
           </div>
-
-          {/* Mobile Filter Drawer Trigger */}
-          <div className="lg:hidden">
-            <Sheet>
-              <SheetTrigger asChild>
-                <Button variant="outline" className="gap-2 rounded-lg h-9 text-xs font-bold">
-                  <SlidersHorizontal className="h-3.5 w-3.5 text-primary" />
-                  Filter Products
-                </Button>
-              </SheetTrigger>
-              <SheetContent side="left" className="w-[300px] sm:w-[360px] p-6 bg-card">
-                <SheetHeader className="mb-4">
-                  <SheetTitle className="text-lg font-black">Filter Catalogue</SheetTitle>
-                </SheetHeader>
-                <CustomerFiltersPanel
-                  categories={categories}
-                  filters={filters}
-                  availableColors={availableColors}
-                  hasActiveFilters={hasActiveFilters}
-                  onClearFilters={clearFilters}
-                  onToggleFacet={toggleFacet}
-                />
-              </SheetContent>
-            </Sheet>
-          </div>
         </div>
 
-        {/* 2-Column Desktop Grid (Sidebar + Product Cards) */}
-        <div className="grid gap-8 lg:grid-cols-[260px_minmax(0,1fr)]">
-          {/* Desktop Left Filter Sidebar */}
-          <aside className="hidden lg:block">
-            <Card className="sticky top-28 border-border bg-card p-5 rounded-2xl shadow-sm">
-              <CustomerFiltersPanel
-                categories={categories}
-                filters={filters}
-                availableColors={availableColors}
-                hasActiveFilters={hasActiveFilters}
-                onClearFilters={clearFilters}
-                onToggleFacet={toggleFacet}
-              />
-            </Card>
-          </aside>
-
-          {/* Product Grid Area */}
+        {/* Full-width Product Grid */}
+        <div>
           <section>
             {/* Loading Skeletons */}
             {loading ? (
-              <div className="grid grid-cols-2 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-3">
+              <div className="grid grid-cols-2 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
                 {[1, 2, 3, 4, 5, 6].map((idx) => (
                   <div key={idx} className="space-y-3 rounded-xl border border-border p-4 bg-card">
                     <Skeleton className="aspect-[4/5] w-full rounded-lg" />
@@ -221,7 +194,7 @@ export function Collections() {
 
             {/* Product Cards */}
             {!loading && products.length > 0 ? (
-              <div className="grid grid-cols-2 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-3 sm:gap-6">
+              <div className="grid grid-cols-2 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 sm:gap-6">
                 {products.map((product) => (
                   <CustomerProductCard key={product._id} product={product} />
                 ))}
