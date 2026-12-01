@@ -124,7 +124,7 @@ export function HeroProductsBanner({
         "• Ultra-Loud Box Speaker & Crystal-Clear 4G VoLTE",
       ]
       : [
-        "• 200MP Pro Camera",
+        "",
       ]);
 
   const finalTheme = theme || (isFeaturePhone ? "amber" : "blue");
@@ -169,8 +169,8 @@ export function HeroProductsBanner({
       <div className="w-full max-w-[1536px] mx-auto px-3 sm:px-4 lg:px-5 xl:px-6">
         <div
           className={`relative overflow-hidden rounded-2xl sm:rounded-3xl border shadow-lg p-5 sm:p-8 md:p-12 lg:py-12 lg:px-8 xl:px-12 min-h-[280px] sm:min-h-[340px] text-slate-900 ${finalTheme === "amber"
-            ? "bg-gradient-to-br from-[#fffbeb] via-[#ffffff] to-[#fef3c7] border-amber-200/80"
-            : "bg-gradient-to-br from-[#eff6ff] via-[#ffffff] to-[#e0f2fe] border-blue-200/80"
+              ? "bg-gradient-to-br from-[#fffbeb] via-[#ffffff] to-[#fef3c7] border-amber-200/80"
+              : "bg-gradient-to-br from-[#eff6ff] via-[#ffffff] to-[#e0f2fe] border-blue-200/80"
             }`}
         >
           {/* Centered Inner Container for Desktop Layout */}
@@ -179,8 +179,8 @@ export function HeroProductsBanner({
             <div className="space-y-3 max-w-md text-center md:text-left z-10">
               <div
                 className={`inline-flex items-center gap-1.5 rounded-full px-3.5 py-1 text-xs font-semibold uppercase tracking-widest ${finalTheme === "amber"
-                  ? "bg-amber-500/10 border border-amber-200 text-amber-800"
-                  : "bg-blue-500/10 border border-blue-200 text-primary"
+                    ? "bg-amber-500/10 border border-amber-200 text-amber-800"
+                    : "bg-blue-500/10 border border-blue-200 text-primary"
                   }`}
               >
                 <Sparkles
@@ -213,8 +213,8 @@ export function HeroProductsBanner({
                 />
                 <Star
                   className={`h-3 w-3 ${finalTheme === "amber"
-                    ? "fill-amber-500 text-amber-500"
-                    : "fill-primary text-primary"
+                      ? "fill-amber-500 text-amber-500"
+                      : "fill-primary text-primary"
                     }`}
                 />
                 <div
@@ -247,8 +247,8 @@ export function HeroProductsBanner({
                       to={`/collection/${p._id}`}
                       title={p.title}
                       className={`group relative flex flex-col items-center justify-end transition-all duration-300 hover:-translate-y-2.5 ${isCenter
-                        ? "h-40 sm:h-52 md:h-64 lg:h-72 w-28 sm:w-38 md:w-48 lg:w-56 z-10"
-                        : "h-32 sm:h-42 md:h-52 lg:h-60 w-22 sm:w-30 md:w-38 lg:w-46 opacity-95 hover:opacity-100"
+                          ? "h-40 sm:h-52 md:h-64 lg:h-72 w-28 sm:w-38 md:w-48 lg:w-56 z-10"
+                          : "h-32 sm:h-42 md:h-52 lg:h-60 w-22 sm:w-30 md:w-38 lg:w-46 opacity-95 hover:opacity-100"
                         }`}
                     >
                       {/* Realistic 3D Ground/Floor Contact Shadow for Physical Depth */}
