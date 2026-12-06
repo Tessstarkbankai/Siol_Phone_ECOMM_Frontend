@@ -530,7 +530,22 @@ export function CustomerNavbar() {
               </div>
             </div>
 
-            {/* Main Product Showcase: Minimal Un-rounded Image Cards with Hover Reveal */}
+            {/* Main Product Showcase: Minimal UN-ROUNDED Image Cards with Hover Reveal */}
+            {activeMegaCategory === "tablets_laptops" || activeMegaCategory === "audio" ? (
+              <div className="flex flex-col items-center justify-center py-12 px-4 text-center bg-[#f8f9fa] border border-neutral-200/90">
+                <span className="inline-flex items-center gap-1.5 rounded-full bg-amber-500/10 border border-amber-200 px-3 py-1 text-[11px] font-bold uppercase tracking-widest text-amber-700 mb-3">
+                  Coming Soon
+                </span>
+                <h3 className="text-lg font-bold text-neutral-900">
+                  {activeMegaCategory === "tablets_laptops"
+                    ? "SiOL Tablets & Laptops — Coming Soon"
+                    : "SiOL TWS & Audio — Coming Soon"}
+                </h3>
+                <p className="text-xs text-neutral-500 mt-1 max-w-md">
+                  Currently showcasing SiOL Smartphones and Feature Phones. Stay tuned for our upcoming launch.
+                </p>
+              </div>
+            ) : (
             <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-3 sm:gap-4 pt-1">
               {isLoadingProducts && displayedProducts.length === 0 ? (
                 // Skeleton loading state with unrounded cards
@@ -602,11 +617,11 @@ export function CustomerNavbar() {
                         </h4>
                         <div className="flex items-baseline gap-1.5 pt-0.5">
                           <span className="text-xs font-bold text-neutral-950">
-                            ₹{finalPrice.toLocaleString("en-IN")}
+                            ₹XXXX
                           </span>
                           {p.salePercentage > 0 && (
                             <span className="text-[10px] text-neutral-400 line-through">
-                              ₹{p.price.toLocaleString("en-IN")}
+                              ₹XXXX
                             </span>
                           )}
                         </div>
@@ -697,6 +712,7 @@ export function CustomerNavbar() {
                 </Link>
               )}
             </div>
+            )}
 
             {/* Bottom Utility Bar (Warranty, Orders, B2B) */}
             <div className="pt-3 border-t border-neutral-200 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-neutral-500">

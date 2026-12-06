@@ -16,7 +16,7 @@ export function AboutPage() {
             Pioneering the Next Generation of SiOL Mobile Tech
           </h1>
           <p className="text-base text-neutral-300 max-w-2xl mx-auto sm:text-lg leading-relaxed">
-            SiOL designs smartphones, keypad phones and audio accessories built for everyday India, sold direct with official SiOL warranty.
+            SiOL MOBILE is India’s premier destination for genuine, brand-sealed flagship smartphones and feature phones from SiOL.
           </p>
         </div>
       </section>
@@ -30,7 +30,7 @@ export function AboutPage() {
             </div>
             <h3 className="text-xl font-bold text-foreground">100% Genuine SiOL & IMEI Verified</h3>
             <p className="text-sm text-muted-foreground leading-relaxed">
-              Every SiOL smartphone, keypad phone and accessory ships factory sealed with official SiOL warranty and free screen protection.
+              Every SiOL handset comes factory sealed directly with official manufacturer warranty and free screen protection.
             </p>
           </div>
 
@@ -38,9 +38,9 @@ export function AboutPage() {
             <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-primary/10 text-primary">
               <ShieldCheck className="h-6 w-6" />
             </div>
-            <h3 className="text-xl font-bold text-foreground">Instant Trade-in & 0% EMI</h3>
+            <h3 className="text-xl font-bold text-foreground">Instant Trade-in Bonus</h3>
             <p className="text-sm text-muted-foreground leading-relaxed">
-              Seamless trade-in evaluations with up to ₹25,000 extra exchange bonuses and flexible 0% No-Cost EMI across major banks.
+              Seamless trade-in evaluations with up to ₹XXXX extra exchange bonuses on your old SiOL smartphone.
             </p>
           </div>
 

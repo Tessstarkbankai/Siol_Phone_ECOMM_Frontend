@@ -51,8 +51,8 @@ const DEFAULT_FEATURE_PHONES: CustomerHomeProduct[] = [
     createdAt: new Date().toISOString(),
   },
   {
-    _id: "fp_siol_retro",
-    title: "SiOL Retro 4G Heritage Edition",
+    _id: "fp_siol_3210",
+    title: "SiOL 3210 4G Heritage Retro Edition",
     brand: "SiOL",
     image: "/Frame 1984079653.png",
     price: 4499,
@@ -61,8 +61,8 @@ const DEFAULT_FEATURE_PHONES: CustomerHomeProduct[] = [
     createdAt: new Date().toISOString(),
   },
   {
-    _id: "fp_siol_smart_lite",
-    title: "SiOL Smart Lite 4G Feature Phone",
+    _id: "fp_siol_prima",
+    title: "SiOL Prima 4G Smart Feature Phone",
     brand: "SiOL",
     image: "/Frame 1984079647.png",
     price: 2999,
@@ -102,8 +102,8 @@ export function HeroProductsBanner({
     products.length > 0
       ? products
       : isFeaturePhone
-      ? DEFAULT_FEATURE_PHONES
-      : [];
+        ? DEFAULT_FEATURE_PHONES
+        : [];
 
   const finalBadge =
     badgeText || (isFeaturePhone ? "THE CLASSIC SERIES" : "SIOL — 2026 FLAGSHIP series");
@@ -120,13 +120,12 @@ export function HeroProductsBanner({
     bulletPoints ||
     (isFeaturePhone
       ? [
-          "• Up to 28 Days Standby Battery Life",
-          "• Ultra-Loud Box Speaker & Crystal-Clear 4G VoLTE",
-        ]
+        "• Up to 28 Days Standby Battery Life",
+        "• Ultra-Loud Box Speaker & Crystal-Clear 4G VoLTE",
+      ]
       : [
-          "• SiOL AI Octa-Core Processor",
-          "• 108MP Pro Camera",
-        ]);
+        "",
+      ]);
 
   const finalTheme = theme || (isFeaturePhone ? "amber" : "blue");
 
@@ -169,27 +168,24 @@ export function HeroProductsBanner({
       {/* 1. Top Banner */}
       <div className="w-full max-w-[1536px] mx-auto px-3 sm:px-4 lg:px-5 xl:px-6">
         <div
-          className={`relative overflow-hidden rounded-2xl sm:rounded-3xl border shadow-lg p-5 sm:p-8 md:p-12 lg:py-12 lg:px-8 xl:px-12 min-h-[280px] sm:min-h-[340px] text-slate-900 ${
-            finalTheme === "amber"
+          className={`relative overflow-hidden rounded-2xl sm:rounded-3xl border shadow-lg p-5 sm:p-8 md:p-12 lg:py-12 lg:px-8 xl:px-12 min-h-[280px] sm:min-h-[340px] text-slate-900 ${finalTheme === "amber"
               ? "bg-gradient-to-br from-[#fffbeb] via-[#ffffff] to-[#fef3c7] border-amber-200/80"
               : "bg-gradient-to-br from-[#eff6ff] via-[#ffffff] to-[#e0f2fe] border-blue-200/80"
-          }`}
+            }`}
         >
           {/* Centered Inner Container for Desktop Layout */}
           <div className="mx-auto max-w-7xl w-full flex flex-col md:flex-row items-center justify-between gap-6 sm:gap-8">
             {/* Left Text Presentation */}
             <div className="space-y-3 max-w-md text-center md:text-left z-10">
               <div
-                className={`inline-flex items-center gap-1.5 rounded-full px-3.5 py-1 text-xs font-semibold uppercase tracking-widest ${
-                  finalTheme === "amber"
+                className={`inline-flex items-center gap-1.5 rounded-full px-3.5 py-1 text-xs font-semibold uppercase tracking-widest ${finalTheme === "amber"
                     ? "bg-amber-500/10 border border-amber-200 text-amber-800"
                     : "bg-blue-500/10 border border-blue-200 text-primary"
-                }`}
+                  }`}
               >
                 <Sparkles
-                  className={`h-3.5 w-3.5 ${
-                    finalTheme === "amber" ? "text-amber-600" : "text-primary"
-                  }`}
+                  className={`h-3.5 w-3.5 ${finalTheme === "amber" ? "text-amber-600" : "text-primary"
+                    }`}
                 />
                 <span>{finalBadge}</span>
               </div>
@@ -212,21 +208,18 @@ export function HeroProductsBanner({
               {/* Star Divider Line */}
               <div className="flex items-center justify-center md:justify-start gap-3 py-1 text-slate-400">
                 <div
-                  className={`h-[1px] w-12 ${
-                    finalTheme === "amber" ? "bg-amber-200" : "bg-blue-200"
-                  }`}
+                  className={`h-[1px] w-12 ${finalTheme === "amber" ? "bg-amber-200" : "bg-blue-200"
+                    }`}
                 />
                 <Star
-                  className={`h-3 w-3 ${
-                    finalTheme === "amber"
+                  className={`h-3 w-3 ${finalTheme === "amber"
                       ? "fill-amber-500 text-amber-500"
                       : "fill-primary text-primary"
-                  }`}
+                    }`}
                 />
                 <div
-                  className={`h-[1px] w-12 ${
-                    finalTheme === "amber" ? "bg-amber-200" : "bg-blue-200"
-                  }`}
+                  className={`h-[1px] w-12 ${finalTheme === "amber" ? "bg-amber-200" : "bg-blue-200"
+                    }`}
                 />
               </div>
 
@@ -253,11 +246,10 @@ export function HeroProductsBanner({
                       key={p._id}
                       to={`/collection/${p._id}`}
                       title={p.title}
-                      className={`group relative flex flex-col items-center justify-end transition-all duration-300 hover:-translate-y-2.5 ${
-                        isCenter
+                      className={`group relative flex flex-col items-center justify-end transition-all duration-300 hover:-translate-y-2.5 ${isCenter
                           ? "h-40 sm:h-52 md:h-64 lg:h-72 w-28 sm:w-38 md:w-48 lg:w-56 z-10"
                           : "h-32 sm:h-42 md:h-52 lg:h-60 w-22 sm:w-30 md:w-38 lg:w-46 opacity-95 hover:opacity-100"
-                      }`}
+                        }`}
                     >
                       {/* Realistic 3D Ground/Floor Contact Shadow for Physical Depth */}
                       <div className="absolute -bottom-2 sm:-bottom-3 left-1/2 -translate-x-1/2 w-[76%] h-3 sm:h-4 rounded-[100%] bg-slate-950/20 blur-[6px] sm:blur-[8px] pointer-events-none transition-all duration-500 group-hover:w-[82%] group-hover:bg-slate-950/28 group-hover:blur-[10px]" />
@@ -271,9 +263,8 @@ export function HeroProductsBanner({
                             setFailedBgRemoval((prev) => ({ ...prev, [p._id]: true }));
                           }
                         }}
-                        className={`relative z-10 h-full w-full object-contain object-bottom filter drop-shadow-[0_14px_22px_rgba(15,23,42,0.18)] drop-shadow-[0_4px_8px_rgba(15,23,42,0.08)] transition-transform duration-500 group-hover:scale-105 select-none pointer-events-none ${
-                          isFailed ? "mix-blend-multiply" : ""
-                        }`}
+                        className={`relative z-10 h-full w-full object-contain object-bottom filter drop-shadow-[0_14px_22px_rgba(15,23,42,0.18)] drop-shadow-[0_4px_8px_rgba(15,23,42,0.08)] transition-transform duration-500 group-hover:scale-105 select-none pointer-events-none ${isFailed ? "mix-blend-multiply" : ""
+                          }`}
                       />
                     </Link>
                   );
@@ -284,9 +275,8 @@ export function HeroProductsBanner({
 
           {/* Ambient Glow */}
           <div
-            className={`absolute -right-20 -top-20 h-72 w-72 rounded-full blur-3xl pointer-events-none ${
-              finalTheme === "amber" ? "bg-amber-300/30" : "bg-blue-300/30"
-            }`}
+            className={`absolute -right-20 -top-20 h-72 w-72 rounded-full blur-3xl pointer-events-none ${finalTheme === "amber" ? "bg-amber-300/30" : "bg-blue-300/30"
+              }`}
           />
         </div>
       </div>
@@ -316,15 +306,13 @@ export function HeroProductsBanner({
                   ? item.price
                   : Math.round(item.finalPrice * 1.25);
               const savings = originalPrice - item.finalPrice;
-              const exchangeDiscount = item.finalPrice >= 120000 ? 8000 : 7000;
-              const emiMonths = item.finalPrice >= 120000 ? 24 : 18;
 
               return (
                 <div
                   key={item._id}
                   className="group relative w-[240px] sm:w-[280px] md:w-[310px] shrink-0 rounded-2xl sm:rounded-3xl border border-neutral-100 bg-white p-4 sm:p-5 shadow-xs transition-all duration-300 hover:shadow-xl hover:border-neutral-200 flex flex-col justify-between overflow-hidden"
                 >
-                  {/* Top: Image, Swatches, Eyebrow & Title */}
+                  {/* Top: Image, Eyebrow & Title */}
                   <div>
                     {/* Pure Image - NO BOX CONTAINER */}
                     <Link
@@ -339,17 +327,8 @@ export function HeroProductsBanner({
                       />
                     </Link>
 
-                    {/* Color Swatches (Centered) */}
-                    <div className="flex items-center justify-center gap-2 my-3 h-5">
-                      <span className="h-4 w-4 rounded-full border border-neutral-700 p-0.5 flex items-center justify-center">
-                        <span className="h-full w-full rounded-full bg-[#f5d0b5]" />
-                      </span>
-                      <span className="h-2.5 w-2.5 rounded-full bg-[#374151]" />
-                      <span className="h-2.5 w-2.5 rounded-full bg-[#e5e7eb]" />
-                    </div>
-
                     {/* Eyebrow */}
-                    <p className="text-xs font-normal text-neutral-500 mb-1">
+                    <p className="text-xs font-normal text-neutral-500 mt-3 mb-1">
                       With Gift
                     </p>
 
@@ -368,17 +347,17 @@ export function HeroProductsBanner({
                     <div>
                       <div className="flex items-baseline gap-2 flex-wrap">
                         <span className="text-base sm:text-lg font-bold text-neutral-900">
-                          From {formatPrice(item.finalPrice)}
+                          From ₹XXXX
                         </span>
                         {originalPrice > item.finalPrice ? (
                           <span className="text-xs text-neutral-400 line-through font-normal">
-                            {formatPrice(originalPrice)}
+                            ₹XXXX
                           </span>
                         ) : null}
                       </div>
                       {savings > 0 ? (
                         <p className="text-xs font-semibold text-[#e11d48] mt-0.5">
-                          Save Up To {formatPrice(savings)}
+                          Save Up To ₹XXXX
                         </p>
                       ) : null}
                     </div>
@@ -390,11 +369,7 @@ export function HeroProductsBanner({
                     <ul className="space-y-1 text-xs text-neutral-600 font-normal">
                       <li className="flex items-center gap-2 truncate">
                         <span className="h-1 w-1 rounded-full bg-neutral-600 shrink-0" />
-                        <span>₹{exchangeDiscount.toLocaleString("en-IN")} Off on Exchange</span>
-                      </li>
-                      <li className="flex items-center gap-2 truncate">
-                        <span className="h-1 w-1 rounded-full bg-neutral-600 shrink-0" />
-                        <span>Up to {emiMonths} Months No Cost EMI</span>
+                        <span>₹XXXX Off on Exchange</span>
                       </li>
                     </ul>
 

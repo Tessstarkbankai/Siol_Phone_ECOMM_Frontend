@@ -28,8 +28,8 @@ export function TopUtilityBar() {
         <div className="flex flex-1 items-center justify-center text-center font-semibold text-white tracking-wide min-w-0 overflow-hidden">
           <Truck className="mr-1.5 h-3.5 w-3.5 text-primary animate-pulse hidden sm:inline shrink-0" />
           <span className="truncate text-[10px] sm:text-xs">
-            🚀 Get up to ₹15,000 Extra on Phone Exchange + 0% No-Cost EMI • Use Code{" "}
-            <span className="text-primary font-bold">NEXUS20</span>
+            🚀 Get up to ₹XXXX Extra on Phone Exchange • Use Code{" "}
+            <span className="text-primary font-bold">SIOL20</span>
           </span>
         </div>
 

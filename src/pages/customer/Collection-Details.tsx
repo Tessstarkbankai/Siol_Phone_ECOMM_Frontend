@@ -166,7 +166,7 @@ export function CollectionDetails() {
       <div className="fixed bottom-0 left-0 right-0 z-40 bg-[#0c0c0e] text-white p-3 border-t border-white/10 shadow-2xl flex items-center justify-between sm:hidden">
         <div>
           <p className="text-xs text-neutral-400 font-medium">Total Price</p>
-          <p className="text-base font-bold text-white">{formatPrice(salePrice)}</p>
+          <p className="text-base font-bold text-white">₹XXXX</p>
         </div>
         <Button
           onClick={() => addToCart(isLoaded, isBootstrapped, Boolean(isSignedIn))}

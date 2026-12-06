@@ -123,7 +123,11 @@ export function StoreHome() {
 
             <div className="grid grid-cols-2 gap-4 sm:grid-cols-2 lg:grid-cols-4 sm:gap-6">
               {mappedProducts.slice(0, 4).map((product) => (
-                <CustomerProductCard key={product._id} product={product} />
+                <CustomerProductCard
+                  key={product._id}
+                  product={product}
+                  showColorSwatches={false}
+                />
               ))}
             </div>
           </div>

@@ -32,7 +32,7 @@ export function TrustStrip() {
     {
       icon: Wallet,
       value: "Pay Your Way",
-      title: "No-cost EMI, UPI and cash on delivery",
+      title: "UPI, cards and cash on delivery",
       desc: "Secure checkout on every order",
       gradient: "from-amber-500/10 to-orange-500/10",
       iconBg: "bg-amber-500/15 text-amber-600",

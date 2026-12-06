@@ -11,15 +11,15 @@ type PortraitVideoStripProps = {
 const defaultSampleVideos: CustomerHomeVideo[] = [
   {
     _id: "sample-1",
-    title: "SiOL Alpha 6 Pro 4K Cinematic Camera Test",
-    caption: "108MP Pro Camera Review",
+    title: "SiOL 16 Pro Max 4K 120fps Cinematic Test",
+    caption: "SiOL Pro Camera Review",
     videoUrl:
       "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
     createdAt: new Date().toISOString(),
   },
   {
     _id: "sample-2",
-    title: "SiOL Alpha 6 Pro 30x Zoom & AI Night Mode",
+    title: "SiOL S25 Ultra 100x Space Zoom & AI Nightography",
     caption: "SiOL AI Zoom Test",
     videoUrl:
       "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4",
@@ -27,24 +27,24 @@ const defaultSampleVideos: CustomerHomeVideo[] = [
   },
   {
     _id: "sample-3",
-    title: "SiOL Nova 5G Everyday Multitasking Experience",
-    caption: "6,000 mAh All-Day Battery",
+    title: "SiOL Z Fold6 Multitasking & Stylus Experience",
+    caption: "Dual Display Productivity",
     videoUrl:
       "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyBlazes.mp4",
     createdAt: new Date().toISOString(),
   },
   {
     _id: "sample-4",
-    title: "SiOL Alpha 6 AI Photo Editing & Voice Assist",
-    caption: "SiOL AI Features",
+    title: "SiOL 9 Pro XL Live & Magic Audio Eraser",
+    caption: "SiOL Tensor G4 AI",
     videoUrl:
       "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMeltdowns.mp4",
     createdAt: new Date().toISOString(),
   },
   {
     _id: "sample-5",
-    title: "SiOL Alpha 6 120Hz Gaming Benchmark",
-    caption: "65W Fast Charge Gaming Test",
+    title: "SiOL 13 120Hz Ray Tracing Gaming Benchmark",
+    caption: "Snapdragon 8 Elite 6000mAh",
     videoUrl:
       "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/WeAreGoingOnBullrun.mp4",
     createdAt: new Date().toISOString(),

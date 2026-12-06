@@ -185,7 +185,7 @@ export function AdminSettings() {
                   </Label>
                   <Input
                     id="bannerTitle"
-                    placeholder="e.g. SiOL Alpha 6 Pro or Summer Mega Sale"
+                    placeholder="e.g. SiOL S25 Ultra or Summer Mega Sale"
                     value={title}
                     onChange={(e) => setTitle(e.target.value)}
                   />

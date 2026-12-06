@@ -129,7 +129,7 @@ export function VendorProductDialog({
                 id="title"
                 value={formValues.title}
                 onChange={(e) => updateField("title", e.target.value)}
-                placeholder="e.g. SiOL Alpha 6 Pro 256GB"
+                placeholder="e.g. SiOL 16 Pro Max 256GB"
                 className="h-10 text-xs rounded-xl"
               />
             </div>

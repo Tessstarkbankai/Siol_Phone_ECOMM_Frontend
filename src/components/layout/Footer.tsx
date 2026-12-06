@@ -40,7 +40,7 @@ const FOOTER_CAROUSEL_SLIDES = [
     tagline: "",
     badges: [
       { icon: ShieldCheck, title: "Official 1-Year Warranty", subtitle: "Full authorized coverage" },
-      { icon: CreditCard, title: "0% No-Cost EMI", subtitle: "Up to 24 months options" },
+      { icon: CreditCard, title: "Secure Checkout", subtitle: "100% encrypted payments" },
       { icon: Sparkles, title: "Guaranteed Trade-In Value", subtitle: "Instant exchange bonus" },
       { icon: Headphones, title: "Priority Support Concierge", subtitle: "Direct technical line" },
     ],
@@ -376,8 +376,11 @@ export function Footer() {
                   </Link>
                 </li>
                 <li>
-                  <Link to="/collections?search=audio" className="hover:text-primary transition">
-                    TWS Audio &amp; Buds
+                  <Link to="/collections?search=audio" className="hover:text-primary transition inline-flex items-center gap-1.5">
+                    <span>TWS Audio &amp; Buds</span>
+                    <span className="text-[10px] font-bold uppercase tracking-wider bg-amber-100 text-amber-800 px-1.5 py-0.5 rounded">
+                      Coming Soon
+                    </span>
                   </Link>
                 </li>
                 <li>

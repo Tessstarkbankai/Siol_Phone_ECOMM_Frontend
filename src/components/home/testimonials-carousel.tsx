@@ -8,8 +8,8 @@ const testimonials = [
     name: "Dr. Ananya Roy",
     city: "Mumbai",
     rating: 5,
-    product: "SiOL Alpha 6 Pro",
-    tag: "Desert Bronze",
+    product: "SiOL 16 Pro Max",
+    tag: "Desert Titanium",
     quote:
       "The 4K cinematic video mode is a game changer for travel vlogging. Battery easily lasts 1.5 full days. Delivered in 24 hours with sealed official SiOL warranty!",
   },
@@ -18,17 +18,17 @@ const testimonials = [
     name: "Vikram Malhotra",
     city: "Bengaluru",
     rating: 5,
-    product: "SiOL Alpha 6 Pro",
-    tag: "Graphite Gray",
+    product: "SiOL S25 Ultra",
+    tag: "Titanium Gray",
     quote:
-      "SiOL AI Live Translate and 30x zoom blew me away during concert shooting. The anti-reflective screen is unmatched under bright sunlight.",
+      "SiOL AI Live Translate and 100x Space Zoom blew me away during concert shooting. The anti-reflective Gorilla Armor screen is unmatched under bright sunlight.",
   },
   {
     id: 3,
     name: "Pooja Hegde",
     city: "Hyderabad",
     rating: 5,
-    product: "SiOL Nova 5G",
+    product: "SiOL Z Fold6",
     tag: "Silver Shadow",
     quote:
       "The big 6.7-inch screen makes split-screen trading and video editing easy, and the 6,000 mAh battery keeps going all day without heating up.",
@@ -38,10 +38,10 @@ const testimonials = [
     name: "Siddharth Sen",
     city: "Delhi NCR",
     rating: 5,
-    product: "SiOL Alpha 6",
+    product: "SiOL 9 Pro XL",
     tag: "Obsidian 256GB",
     quote:
-      "SiOL AI photo editing is effortless and the camera is consistent in every light. Regular software updates keep the phone feeling new.",
+      "SiOL AI and Magic Editor make photo editing effortless. Best smartphone camera consistency on the market with 7 years of guaranteed Android updates.",
   },
   {
     id: 5,
@@ -51,24 +51,24 @@ const testimonials = [
     product: "SiOL Alpha 6",
     tag: "Midnight Blue",
     quote:
-      "Incredible value for money! The 120Hz AMOLED display and 65W fast charging feel like a ₹50,000 phone for a fraction of the cost. Super smooth software.",
+      "Incredible value for money! The 120Hz AMOLED display and 65W fast charging feel like a flagship phone for a fraction of the cost. Super smooth software.",
   },
   {
     id: 6,
     name: "Meera Nair",
     city: "Kochi",
     rating: 5,
-    product: "SiOL Buds Pro",
+    product: "SiOL Pro Flagship",
     tag: "Silver Edition",
     quote:
-      "Noise cancelling on flights is phenomenal. Battery easily lasts through long trips. Genuine sealed box with official SiOL warranty certificate.",
+      "Audio clarity and camera performance on flights and trips are phenomenal. Battery easily lasts through international round trips. Genuine sealed box with official brand warranty certificate.",
   },
   {
     id: 7,
     name: "Karan Johar",
     city: "Chandigarh",
     rating: 5,
-    product: "SiOL Alpha 6",
+    product: "SiOL 13",
     tag: "Emerald Green",
     quote:
       "A real gaming powerhouse. The 120Hz display feels unreal in BGMI with zero frame drops during long competitive sessions.",

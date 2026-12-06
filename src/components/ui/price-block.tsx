@@ -54,11 +54,11 @@ export function PriceBlock({
 
   return (
     <div className={cn("flex items-center flex-wrap", sizeClasses.wrap, className)}>
-      <span className={sizeClasses.price}>{formatPrice(effectiveFinalPrice)}</span>
+      <span className={sizeClasses.price}>₹XXXX</span>
 
       {hasDiscount ? (
         <>
-          <span className={sizeClasses.mrp}>{formatPrice(price)}</span>
+          <span className={sizeClasses.mrp}>₹XXXX</span>
           <span className={sizeClasses.badge}>{salePercentage}% OFF</span>
         </>
       ) : null}

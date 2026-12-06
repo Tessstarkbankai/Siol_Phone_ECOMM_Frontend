@@ -14,6 +14,7 @@ const DOCK_CATEGORIES = [
     image: "/categories/feature-phone.png",
     matchTerms: ["feature", "keypad", "basic", "bar"],
     fallbackLink: "/collections?search=feature",
+    comingSoon: false,
   },
   {
     id: "smartphone",
@@ -21,6 +22,7 @@ const DOCK_CATEGORIES = [
     image: "/categories/smartphone.png",
     matchTerms: ["smart", "phone", "5g", "android"],
     fallbackLink: "/collections?search=phone",
+    comingSoon: false,
   },
   {
     id: "headphone",
@@ -28,14 +30,23 @@ const DOCK_CATEGORIES = [
     image: "/categories/headphone.png",
     matchTerms: ["headphone", "audio", "tws", "earbud", "sound"],
     fallbackLink: "/collections?search=audio",
+    comingSoon: true,
   },
-
+  {
+    id: "tablets",
+    name: "Tablets & Laptops",
+    image: "/categories/shopping.jpg",
+    matchTerms: ["fold", "flip", "dual"],
+    fallbackLink: "/collections?category=tablets-laptops",
+    comingSoon: true,
+  },
   {
     id: "earbuds",
     name: "Earbuds",
     image: "/categories/earbuds.png",
     matchTerms: ["watch", "band", "wearable"],
-    fallbackLink: "/collections?search=watch",
+    fallbackLink: "/collections?search=tws",
+    comingSoon: true,
   },
 ];
 
@@ -176,6 +187,12 @@ export function CircularCollectionStrip({ categories }: CircularCollectionStripP
                   >
                     {item.name}
                   </span>
+
+                  {item.comingSoon ? (
+                    <span className="mt-1 rounded-full bg-amber-100 border border-amber-200 px-1.5 py-0.5 text-[8px] sm:text-[9px] font-bold uppercase tracking-wider text-amber-800 whitespace-nowrap">
+                      Coming Soon
+                    </span>
+                  ) : null}
 
                   {/* Active macOS Dock Indicator Dot */}
                   <span
