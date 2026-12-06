@@ -277,7 +277,7 @@ export function Footer() {
       </div>
 
       {/* ========================================================================= */}
-      {/* 2. MINIMAL SMARTPHONE BRAND BOTTOM FOOTER (VIVO / OPPO / APPLE STYLE)    */}
+      {/* 2. MINIMAL SMARTPHONE BRAND BOTTOM FOOTER     */}
       {/* ========================================================================= */}
       <div className="mx-auto max-w-7xl px-4 py-10 sm:py-14 sm:px-6 lg:px-8">
         <div className="flex flex-col lg:flex-row items-start justify-between gap-10 lg:gap-14">
@@ -291,7 +291,7 @@ export function Footer() {
               />
             </Link>
             <p className="text-xs sm:text-sm text-neutral-500 max-w-sm leading-relaxed">
-              India&apos;s premier smartphone brand. Designing next-generation 5G flagships, foldables, and high-fidelity audio engineered for ultimate longevity.
+              SIOL is India&apos;s next-generation mobile technology brand, crafting great Smartphones and Feature phones, engineered for longevity.
             </p>
 
             {/* Social Media Icons */}
@@ -371,11 +371,6 @@ export function Footer() {
                   </Link>
                 </li>
                 <li>
-                  <Link to="/collections?category=foldable" className="hover:text-primary transition">
-                    Foldables &amp; Flips
-                  </Link>
-                </li>
-                <li>
                   <Link to="/collections?search=feature" className="hover:text-primary transition">
                     Classic Keypad Phones
                   </Link>
@@ -416,7 +411,17 @@ export function Footer() {
                 </li>
                 <li>
                   <Link to="/shipping-policy" className="hover:text-primary transition">
-                    Express Delivery Policy
+                    Shipping Policy
+                  </Link>
+                </li>
+                <li>
+                  <Link to="/quality-policy" className="hover:text-primary transition">
+                    Quality Policy
+                  </Link>
+                </li>
+                <li>
+                  <Link to="/user-manuals" className="hover:text-primary transition">
+                    User Manuals
                   </Link>
                 </li>
                 {isDistributorProgramEnabled() && (

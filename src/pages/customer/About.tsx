@@ -10,13 +10,13 @@ export function AboutPage() {
         <div className="mx-auto max-w-5xl px-4 text-center space-y-4">
           <div className="inline-flex items-center gap-1.5 rounded-full bg-primary/20 border border-primary/30 px-3.5 py-1 text-xs font-semibold uppercase tracking-widest text-primary">
             <Sparkles className="h-3.5 w-3.5" />
-            <span>NEXUS MOBILE • The Flagship Destination</span>
+            <span>SiOL MOBILE • Designed for India</span>
           </div>
           <h1 className="text-3xl font-bold tracking-tight sm:text-5xl lg:text-6xl text-white">
-            Pioneering the Next Generation of Mobile Tech
+            Pioneering the Next Generation of SiOL Mobile Tech
           </h1>
           <p className="text-base text-neutral-300 max-w-2xl mx-auto sm:text-lg leading-relaxed">
-            NEXUS MOBILE is India’s premier destination for genuine, brand-sealed flagship smartphones, foldables, and pro ecosystem accessories from Apple, Samsung, Google, and OnePlus.
+            SiOL designs smartphones, keypad phones and audio accessories built for everyday India, sold direct with official SiOL warranty.
           </p>
         </div>
       </section>
@@ -28,9 +28,9 @@ export function AboutPage() {
             <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-primary/10 text-primary">
               <Award className="h-6 w-6" />
             </div>
-            <h3 className="text-xl font-bold text-foreground">100% Brand Sealed & IMEI Verified</h3>
+            <h3 className="text-xl font-bold text-foreground">100% Genuine SiOL & IMEI Verified</h3>
             <p className="text-sm text-muted-foreground leading-relaxed">
-              Every iPhone, Galaxy, and Pixel handset comes factory sealed directly with direct official manufacturer warranty and free screen protection.
+              Every SiOL smartphone, keypad phone and accessory ships factory sealed with official SiOL warranty and free screen protection.
             </p>
           </div>
 
@@ -50,7 +50,7 @@ export function AboutPage() {
             </div>
             <h3 className="text-xl font-bold text-foreground">50,000+ Verified Buyers</h3>
             <p className="text-sm text-muted-foreground leading-relaxed">
-              Serving tech enthusiasts, creators, and professionals nationwide with same-day metro dispatch and dedicated tech concierge support.
+              Serving SiOL users nationwide with same-day metro dispatch and dedicated SiOL care support.
             </p>
           </div>
         </div>
@@ -59,10 +59,10 @@ export function AboutPage() {
         <div className="rounded-3xl bg-neutral-900 text-white p-8 sm:p-12 border border-white/10 flex flex-col md:flex-row items-center justify-between gap-8">
           <div className="space-y-2 max-w-xl">
             <h3 className="text-2xl font-black sm:text-3xl text-white">
-              Discover the New Collection Today
+              Discover the New SiOL Collection Today
             </h3>
             <p className="text-sm text-neutral-300">
-              Join thousands of discerning customers upgrading their daily lifestyle essentials.
+              Join thousands of customers who have upgraded to SiOL.
             </p>
           </div>
           <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-white font-bold h-12 px-8 rounded-xl shrink-0">

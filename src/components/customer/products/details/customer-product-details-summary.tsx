@@ -178,7 +178,7 @@ export function CustomerProductDetailsSummary({
               Instant Smartphone Exchange Bonus
             </p>
             <p className="text-[11px] text-muted-foreground">
-              Trade in your old Apple, Samsung, or OnePlus smartphone for instant discount.
+              Trade in your old smartphone and upgrade to SiOL with an instant discount.
             </p>
           </div>
           <button

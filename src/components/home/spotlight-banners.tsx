@@ -63,8 +63,8 @@ export function SpotlightBanners() {
 
             <div className="relative z-10 pt-6">
               <Button asChild className="bg-slate-900 hover:bg-slate-800 text-white font-bold h-11 px-6 rounded-xl shadow-md">
-                <Link to="/collections?brand=Apple" className="inline-flex items-center gap-2">
-                  <span>Shop Titanium Flagships</span>
+                <Link to="/collections?brand=SiOL" className="inline-flex items-center gap-2">
+                  <span>Shop SiOL Flagships</span>
                   <ArrowRight className="h-4 w-4" />
                 </Link>
               </Button>

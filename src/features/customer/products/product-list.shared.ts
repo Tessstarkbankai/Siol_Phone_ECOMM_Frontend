@@ -1,20 +1,6 @@
 import type { CustomerProduct } from "./types";
 
-export const BRAND_OPTIONS = [
-  "Apple",
-  "Samsung",
-  "Google",
-  "OnePlus",
-  "Xiaomi",
-  "Nothing",
-  "ASUS",
-  "Anker",
-  "Baseus",
-  "Sony",
-  "Motorola",
-  "Vivo",
-  "Realme",
-];
+export const BRAND_OPTIONS = ["SiOL"];
 
 export const SIZE_OPTIONS = ["128GB", "256GB", "512GB", "1TB", "2TB", "S", "M", "L"] as const;
 

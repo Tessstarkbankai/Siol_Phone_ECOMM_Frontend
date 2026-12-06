@@ -51,9 +51,9 @@ const DEFAULT_FEATURE_PHONES: CustomerHomeProduct[] = [
     createdAt: new Date().toISOString(),
   },
   {
-    _id: "fp_nokia_3210",
-    title: "Nokia 3210 4G Heritage Retro Edition",
-    brand: "Nokia",
+    _id: "fp_siol_retro",
+    title: "SiOL Retro 4G Heritage Edition",
+    brand: "SiOL",
     image: "/Frame 1984079653.png",
     price: 4499,
     finalPrice: 3999,
@@ -61,9 +61,9 @@ const DEFAULT_FEATURE_PHONES: CustomerHomeProduct[] = [
     createdAt: new Date().toISOString(),
   },
   {
-    _id: "fp_jiophone_prima",
-    title: "JioPhone Prima 4G Smart Feature Phone",
-    brand: "JioPhone",
+    _id: "fp_siol_smart_lite",
+    title: "SiOL Smart Lite 4G Feature Phone",
+    brand: "SiOL",
     image: "/Frame 1984079647.png",
     price: 2999,
     finalPrice: 2599,
@@ -124,8 +124,8 @@ export function HeroProductsBanner({
           "• Ultra-Loud Box Speaker & Crystal-Clear 4G VoLTE",
         ]
       : [
-          "• Snapdragon 8 Elite",
-          "• 200MP Pro Camera",
+          "• SiOL AI Octa-Core Processor",
+          "• 108MP Pro Camera",
         ]);
 
   const finalTheme = theme || (isFeaturePhone ? "amber" : "blue");

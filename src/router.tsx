@@ -33,6 +33,8 @@ import FAQPage from "./pages/customer/FAQ";
 import SupportPage from "./pages/customer/Support";
 import ShippingPolicyPage from "./pages/customer/ShippingPolicy";
 import ReturnPolicyPage from "./pages/customer/ReturnPolicy";
+import QualityPolicyPage from "./pages/customer/QualityPolicy";
+import UserManualsPage from "./pages/customer/UserManuals";
 import PrivacyPolicyPage from "./pages/customer/PrivacyPolicy";
 import TermsPage from "./pages/customer/Terms";
 import NotFoundPage from "./pages/NotFound";
@@ -77,6 +79,14 @@ export const router = createBrowserRouter([
       {
         path: "return-policy",
         element: <ReturnPolicyPage />,
+      },
+      {
+        path: "user-manuals",
+        element: <UserManualsPage />,
+      },
+      {
+        path: "quality-policy",
+        element: <QualityPolicyPage />,
       },
       {
         path: "privacy-policy",

@@ -11,40 +11,40 @@ type PortraitVideoStripProps = {
 const defaultSampleVideos: CustomerHomeVideo[] = [
   {
     _id: "sample-1",
-    title: "iPhone 16 Pro Max 4K 120fps Cinematic Test",
-    caption: "A18 Pro Camera Review",
+    title: "SiOL Alpha 6 Pro 4K Cinematic Camera Test",
+    caption: "108MP Pro Camera Review",
     videoUrl:
       "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
     createdAt: new Date().toISOString(),
   },
   {
     _id: "sample-2",
-    title: "Galaxy S25 Ultra 100x Space Zoom & AI Nightography",
-    caption: "Galaxy AI Zoom Test",
+    title: "SiOL Alpha 6 Pro 30x Zoom & AI Night Mode",
+    caption: "SiOL AI Zoom Test",
     videoUrl:
       "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4",
     createdAt: new Date().toISOString(),
   },
   {
     _id: "sample-3",
-    title: "Galaxy Z Fold6 Multitasking & S-Pen Experience",
-    caption: "Dual Display Productivity",
+    title: "SiOL Nova 5G Everyday Multitasking Experience",
+    caption: "6,000 mAh All-Day Battery",
     videoUrl:
       "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyBlazes.mp4",
     createdAt: new Date().toISOString(),
   },
   {
     _id: "sample-4",
-    title: "Pixel 9 Pro XL Gemini Live & Magic Audio Eraser",
-    caption: "Google Tensor G4 AI",
+    title: "SiOL Alpha 6 AI Photo Editing & Voice Assist",
+    caption: "SiOL AI Features",
     videoUrl:
       "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMeltdowns.mp4",
     createdAt: new Date().toISOString(),
   },
   {
     _id: "sample-5",
-    title: "OnePlus 13 120Hz Ray Tracing Gaming Benchmark",
-    caption: "Snapdragon 8 Elite 6000mAh",
+    title: "SiOL Alpha 6 120Hz Gaming Benchmark",
+    caption: "65W Fast Charge Gaming Test",
     videoUrl:
       "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/WeAreGoingOnBullrun.mp4",
     createdAt: new Date().toISOString(),

@@ -198,7 +198,7 @@ export function StoreHome() {
           </div>
         </section>
       ) : null} */}
-      {/* 10. OPPO-Style Community Carousel */}
+      {/* 10. SiOL Community Carousel */}
       <CommunityCarousel
         communityImages={data.communityImages}
         banners={data.banners}
