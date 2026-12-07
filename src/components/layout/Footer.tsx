@@ -403,6 +403,16 @@ export function Footer() {
                   </Link>
                 </li>
                 <li>
+                  <Link to="/press-media" className="hover:text-primary transition">
+                    Press &amp; Media
+                  </Link>
+                </li>
+                <li>
+                  <Link to="/support/contact-us" className="hover:text-primary transition">
+                    Contact Us
+                  </Link>
+                </li>
+                <li>
                   <Link to="/support#service-centers" className="hover:text-primary transition">
                     Service Center Locator
                   </Link>
@@ -484,8 +494,19 @@ export function Footer() {
           </div>
         </div>
 
+        {/* Disclaimer Strip */}
+        <div className="mt-10 pt-4 border-t border-neutral-200 text-[11px] leading-relaxed text-neutral-500">
+          <p>
+            <span className="font-semibold text-neutral-600">Disclaimer:</span> Product images, features, colors and
+            specifications shown here are for representational purpose only and the actual may vary.{" "}
+            <span className="font-medium">Copyright © SiOL Technologies India Pvt. Ltd.</span> &apos;SiOL&apos; is a
+            registered trademark, wholly owned by M/s SiOL Technologies India Pvt. Ltd. Any imitation of trademark
+            and/or label is illegal and is a punishable offence.
+          </p>
+        </div>
+
         {/* Bottom Legal & Payment Strip */}
-        <div className="mt-10 pt-6 border-t border-neutral-200 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between text-xs text-neutral-500">
+        <div className="mt-4 pt-6 border-t border-neutral-200 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between text-xs text-neutral-500">
           <p>© 2026 SiOL Technologies India Pvt. Ltd. All rights reserved.</p>
 
           <div className="flex flex-wrap items-center gap-3 text-[11px] text-neutral-600">
